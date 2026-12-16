@@ -1,0 +1,336 @@
+/* ETIKAKU - DAFTAR PEMBELAJARAN PER NILAI */
+
+.material-value-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f2f6fa;
+  color: #263047;
+  font-family: inherit;
+}
+
+.material-value-page * {
+  box-sizing: border-box;
+}
+
+.material-value-navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 6%;
+  background: #ffffff;
+  border-bottom: 1px solid #e8edf1;
+}
+
+.material-value-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #163251;
+  font-size: 21px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.material-value-brand span {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #20b59a;
+  color: #ffffff;
+}
+
+.value-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #15988b;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.material-value-main {
+  width: min(1120px, 90%);
+  flex: 1;
+  margin: 0 auto;
+  padding: 30px 0 55px;
+}
+
+.value-breadcrumb {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 20px;
+  color: #9aa4b1;
+  font-size: 11px;
+}
+
+.value-breadcrumb a {
+  color: #15988b;
+  text-decoration: none;
+}
+
+.value-breadcrumb strong {
+  color: #596579;
+}
+
+.value-hero {
+  padding: 34px 38px;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #e5f7f3, #edf4ff);
+}
+
+.value-eyebrow {
+  color: #15988b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.value-hero h1 {
+  margin: 12px 0;
+  color: #163251;
+  font-size: clamp(26px, 3vw, 34px);
+}
+
+.value-hero p {
+  max-width: 720px;
+  margin: 0;
+  color: #71818e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.value-progress-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px 20px;
+  align-items: center;
+  margin-top: 22px;
+  padding: 21px 24px;
+  border: 1px solid #e9eef2;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.value-progress-card h2 {
+  margin: 0 0 5px;
+  color: #303b50;
+  font-size: 15px;
+}
+
+.value-progress-card p {
+  margin: 0;
+  color: #929aaa;
+  font-size: 11px;
+}
+
+.value-progress-card > strong {
+  color: #15988b;
+  font-size: 24px;
+}
+
+.value-progress-track {
+  grid-column: 1 / -1;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #edf1f4;
+}
+
+.value-progress-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #20a995;
+}
+
+.value-lessons-section {
+  margin-top: 36px;
+}
+
+.value-lessons-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.value-lessons-heading h2 {
+  margin: 0 0 6px;
+  color: #293449;
+  font-size: 20px;
+}
+
+.value-lessons-heading p,
+.value-lessons-heading > span {
+  margin: 0;
+  color: #929aaa;
+  font-size: 11px;
+}
+
+.value-lessons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.value-lesson-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px 19px;
+  border: 1px solid #e9eef2;
+  border-radius: 13px;
+  background: #ffffff;
+}
+
+.value-lesson-number {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #eaf8f6;
+  color: #15988b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.value-lesson-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.value-lesson-info h3 {
+  margin: 0 0 5px;
+  color: #303b50;
+  font-size: 14px;
+}
+
+.value-lesson-info p {
+  margin: 0 0 7px;
+  color: #8791a0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.value-lesson-info span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #929aaa;
+  font-size: 10px;
+}
+
+.value-lesson-completed {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #27965e;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.value-lesson-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  background: #eaf8f6;
+  color: #15988b;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.value-lesson-open:hover {
+  background: #d9f1ec;
+}
+
+.material-value-empty,
+.material-value-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 55px 20px;
+  color: #15988b;
+  text-align: center;
+}
+
+.material-value-empty h3,
+.material-value-state h2 {
+  margin: 0;
+  color: #263e4b;
+}
+
+.material-value-empty p,
+.material-value-state p {
+  margin: 0;
+  color: #8791a0;
+  font-size: 12px;
+}
+
+.material-value-state {
+  min-height: 60vh;
+}
+
+.material-value-footer {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 6%;
+  background: #193653;
+  color: #ffffff;
+}
+
+.material-value-footer span {
+  color: #dce5ef;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .material-value-main {
+    width: 92%;
+  }
+
+  .value-hero {
+    padding: 26px 22px;
+  }
+
+  .value-lesson-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .value-lesson-info {
+    flex-basis: calc(100% - 58px);
+  }
+
+  .value-lesson-completed {
+    margin-left: 54px;
+  }
+
+  .value-lesson-open {
+    margin-left: auto;
+  }
+
+  .material-value-footer {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}
