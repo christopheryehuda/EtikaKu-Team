@@ -1,0 +1,648 @@
+/* SIMULASI - diselaraskan dengan halaman Materi dan Kuis */
+
+.simulations-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f7f9fc;
+  color: #263047;
+  font-family: inherit;
+}
+
+.simulations-main {
+  width: min(1240px, 90%);
+  margin: 0 auto;
+  padding: 38px 0 55px;
+  flex: 1;
+}
+
+/* Navbar menggunakan kelas materials-navbar agar tampilannya sama dengan Materi/Kuis. */
+.simulations-page .materials-navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 0 6%;
+  background: #fff;
+  border-bottom: 1px solid #edf0f4;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.simulations-page .materials-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #263047;
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.simulations-page .materials-brand-mark {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #20a995;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.simulations-page .materials-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.simulations-page .materials-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 11px;
+  border-radius: 9px;
+  color: #747d91;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: .2s ease;
+}
+
+.simulations-page .materials-nav-link:hover {
+  background: #f0f9f8;
+  color: #15988b;
+}
+
+.simulations-page .materials-nav-link.active {
+  background: #eaf8f6;
+  color: #15988b;
+}
+
+.simulations-page .materials-nav-link.nav-unavailable {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.simulations-page .materials-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.simulations-page .materials-points {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 11px;
+  border-radius: 20px;
+  background: #fff7e8;
+  color: #d9952f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.simulations-page .materials-avatar {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e4f4f1;
+  color: #15988b;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.simulations-page .materials-user-name {
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.simulations-page .materials-logout {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 9px;
+  background: #fff0ef;
+  color: #dc6460;
+  cursor: pointer;
+}
+
+.simulations-page .materials-logout:hover { background: #ffe1df; }
+.simulations-page .materials-menu-toggle { display: none; }
+
+/* Header utama mengikuti hero Materi dan Kuis */
+.simulations-hero {
+  min-height: 175px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 25px 32px;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #e8f8f5, #eff5ff);
+  overflow: hidden;
+}
+
+.simulations-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #15988b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.simulations-hero h1 {
+  margin: 0 0 10px;
+  color: #263e4b;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.simulations-hero p {
+  max-width: 620px;
+  margin: 0;
+  color: #71818e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.simulations-hero-art {
+  width: 155px;
+  height: 135px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.simulations-hero-circle {
+  width: 108px;
+  height: 108px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  border-radius: 50%;
+  background: #d5efea;
+  color: #20a89a;
+}
+
+.simulations-hero-circle span {
+  position: absolute;
+  top: 1px;
+  right: -7px;
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border: 3px solid #f0f8f8;
+  border-radius: 50%;
+  background: #e7a94e;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* Banner ringkasan mengikuti summary Materi/Kuis */
+.simulations-learning-banner {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 20px 23px;
+  margin-top: 22px;
+  border: 1px solid #edf0f4;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.simulations-banner-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #e5f5f1;
+  color: #20a995;
+}
+
+.simulations-banner-text { flex: 1; min-width: 0; }
+.simulations-banner-text h2 {
+  margin: 0 0 6px;
+  color: #303b50;
+  font-size: 15px;
+}
+.simulations-banner-text p {
+  margin: 0;
+  color: #8b95a4;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.simulations-banner-text p span { color: #15988b; padding: 0 3px; }
+.simulations-banner-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 85px;
+  padding-left: 18px;
+  border-left: 1px solid #edf0f4;
+}
+.simulations-banner-count strong { color: #15988b; font-size: 23px; }
+.simulations-banner-count span { color: #929aaa; font-size: 10px; }
+
+/* Daftar kasus */
+.simulations-list-section { margin-top: 38px; }
+.simulations-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+.simulations-section-heading h2 {
+  margin: 0 0 6px;
+  color: #293449;
+  font-size: 20px;
+}
+.simulations-section-heading p {
+  margin: 0;
+  color: #929aaa;
+  font-size: 12px;
+}
+.simulations-section-heading > span {
+  color: #929aaa;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.simulations-filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.simulations-filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.simulations-filter-button {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 12px;
+  border: 1px solid #e8edf1;
+  border-radius: 9px;
+  background: #fff;
+  color: #747d91;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  transition: .2s ease;
+}
+.simulations-filter-button span {
+  min-width: 17px;
+  height: 17px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0 3px;
+  border-radius: 20px;
+  background: #f1f4f6;
+  color: #8791a0;
+  font-size: 9px;
+}
+.simulations-filter-button:hover {
+  border-color: #b9ded5;
+  color: #15988b;
+}
+.simulations-filter-button.active {
+  border-color: #20a995;
+  background: #eaf8f6;
+  color: #15988b;
+}
+.simulations-filter-button.active span {
+  background: #d4eee8;
+  color: #15988b;
+}
+
+.simulations-search {
+  width: min(100%, 300px);
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #e8edf1;
+  border-radius: 10px;
+  background: #fff;
+  color: #929aaa;
+  flex-shrink: 0;
+}
+.simulations-search:focus-within {
+  border-color: #20a995;
+  box-shadow: 0 0 0 3px rgba(32,169,149,.09);
+}
+.simulations-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #263047;
+  font: inherit;
+  font-size: 12px;
+}
+.simulations-search input::placeholder { color: #a2a9b5; }
+
+.simulations-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.simulation-case-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #edf0f4;
+  border-radius: 15px;
+  background: #fff;
+  transition: transform .2s, box-shadow .2s;
+}
+.simulation-case-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(31,45,61,.07);
+}
+.simulation-illustration {
+  position: relative;
+  display: flex;
+  height: 145px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.simulation-illustration img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.illustration-artwork {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  height: 100%;
+}
+.illustration-artwork span {
+  max-width: 145px;
+  color: currentColor;
+  font-size: 14px;
+  font-weight: 700;
+}
+.illustration-integritas { background:#e4edf9; color:#193c70; }
+.illustration-tanggung-jawab { background:#d4f3e8; color:#078363; }
+.illustration-keadilan { background:#ffead8; color:#b75b19; }
+.illustration-toleransi { background:#eee5fb; color:#7650aa; }
+.illustration-kepedulian { background:#fbe5ee; color:#b34c77; }
+.illustration-kesadaran-moral { background:#dff3f7; color:#147e8b; }
+.illustration-kesopanan { background:#f9eddb; color:#a46c2b; }
+.illustration-kedisiplinan { background:#e7edf3; color:#47647e; }
+.illustration-hak-orang-lain { background:#e8eafa; color:#565da3; }
+.illustration-variant-0 { background:#e4edf9; color:#193c70; }
+.illustration-variant-1 { background:#d4f3e8; color:#078363; }
+.illustration-variant-2 { background:#ffead8; color:#b75b19; }
+.illustration-variant-3 { background:#eee5fb; color:#7650aa; }
+.illustration-variant-4 { background:#fbe5ee; color:#b34c77; }
+.illustration-variant-5 { background:#dff3f7; color:#147e8b; }
+
+.simulation-case-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 19px 20px 17px;
+}
+.simulation-value-name {
+  display: block;
+  margin-bottom: 8px;
+  color: #15988b;
+  font-size: 9px;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: .7px;
+  text-transform: uppercase;
+}
+.simulation-case-content h3 {
+  margin: 0 0 9px;
+  color: #303b50;
+  font-size: 16px;
+  line-height: 1.45;
+  font-weight: 750;
+}
+.simulation-case-description {
+  min-height: 54px;
+  margin: 0;
+  color: #8791a0;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.simulation-case-meta {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 16px;
+  padding: 13px 0;
+  border-top: 1px solid #f0f2f5;
+  color: #929aaa;
+  font-size: 10px;
+}
+.simulation-case-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.simulation-start-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 13px;
+  margin-top: auto;
+  border-radius: 9px;
+  background: #eaf8f6;
+  color: #15988b;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  transition: .2s ease;
+}
+.simulation-start-link:hover {
+  background: #d9f1ec;
+  color: #087d73;
+}
+
+.simulations-status {
+  display: flex;
+  min-height: 190px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #edf0f4;
+  border-radius: 14px;
+  background: #fff;
+  color: #929aaa;
+  text-align: center;
+}
+.simulations-status h3 {
+  margin: 0;
+  color: #303b50;
+  font-size: 16px;
+}
+.simulations-status p { margin: 0; font-size: 12px; line-height: 1.7; }
+.simulations-status button {
+  padding: 10px 15px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: #20a995;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+}
+.simulations-spinner {
+  width: 27px;
+  height: 27px;
+  border: 3px solid #d9f0e6;
+  border-top-color: #20a995;
+  border-radius: 50%;
+  animation: simulations-spin .8s linear infinite;
+}
+@keyframes simulations-spin { to { transform: rotate(360deg); } }
+
+/* Footer sama dengan halaman Materi */
+.simulations-page .materials-footer {
+  width: 100%;
+  min-height: 78px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px max(5%, calc((100vw - 1550px) / 2));
+  background: #193653;
+  color: #dce5ef;
+}
+.simulations-page .materials-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.simulations-page .materials-footer-mark {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #20a995;
+  color: #fff;
+}
+.simulations-page .materials-footer p {
+  margin: 0;
+  color: #dce5ef;
+  font-size: 11px;
+  text-align: center;
+}
+.simulations-page .materials-footer-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.simulations-page .materials-footer-links span {
+  color: #dce5ef;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .simulations-page .materials-nav { gap: 2px; }
+  .simulations-page .materials-nav-link { padding: 9px 7px; font-size: 11px; }
+  .simulations-page .materials-user { gap: 7px; }
+  .simulations-page .materials-user-name { display: none; }
+}
+@media (max-width: 900px) {
+  .simulations-main { width: 90%; }
+  .simulations-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .simulations-filter-row { align-items: stretch; flex-direction: column; }
+  .simulations-search { width: 100%; box-sizing: border-box; }
+  .simulations-page .materials-navbar { flex-wrap: wrap; padding: 12px 5%; }
+  .simulations-page .materials-menu-toggle {
+    display: block;
+    padding: 8px 11px;
+    border: 1px solid #e8edf1;
+    border-radius: 8px;
+    background: #fff;
+    color: #263047;
+    font: inherit;
+    font-size: 11px;
+  }
+  .simulations-page .materials-nav {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 0;
+    border-top: 1px solid #edf0f4;
+  }
+  .simulations-page .materials-nav.show { display: flex; }
+  .simulations-page .materials-nav-link { padding: 11px; font-size: 12px; }
+  .simulations-page .materials-nav-link svg { display: block; }
+  .simulations-page .materials-user { margin-left: auto; }
+  .simulations-page .materials-footer { flex-wrap: wrap; justify-content: center; padding: 22px 5%; }
+}
+@media (max-width: 650px) {
+  .simulations-main { width: 92%; padding: 23px 0 38px; }
+  .simulations-hero { min-height: 160px; padding: 23px; }
+  .simulations-hero h1 { font-size: 23px; }
+  .simulations-hero-art { width: 100px; height: 100px; }
+  .simulations-hero-circle { width: 80px; height: 80px; }
+  .simulations-hero-circle > svg { width: 37px; }
+  .simulations-learning-banner { align-items: flex-start; flex-wrap: wrap; padding: 17px; }
+  .simulations-banner-text { flex-basis: calc(100% - 70px); }
+  .simulations-banner-count { width: 100%; flex-direction: row; justify-content: flex-start; gap: 8px; padding: 10px 0 0; border-left: 0; border-top: 1px solid #edf0f4; }
+  .simulations-section-heading { align-items: flex-start; flex-direction: column; }
+  .simulations-cards-grid { grid-template-columns: 1fr; gap: 14px; }
+  .simulation-illustration { height: 155px; }
+  .simulation-case-description { min-height: 0; }
+  .simulations-page .materials-footer { flex-direction: column; text-align: center; gap: 16px; }
+  .simulations-page .materials-footer-links { flex-wrap: wrap; justify-content: center; gap: 15px; }
+}
+@media (max-width: 420px) {
+  .simulations-page .materials-user-name { display: none; }
+  .simulations-page .materials-points { padding: 7px 9px; font-size: 10px; }
+  .simulations-hero { padding: 20px 17px; }
+  .simulations-hero p { font-size: 12px; }
+}
