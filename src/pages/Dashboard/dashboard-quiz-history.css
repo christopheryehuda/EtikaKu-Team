@@ -1,0 +1,195 @@
+/* Riwayat kuis pada Dashboard EtikaKu */
+.dashboard-quiz-history {
+  margin-top: 24px;
+}
+
+.dashboard-quiz-history-message {
+  margin: 18px 0 4px;
+  color: #89939b;
+  font-size: 13px;
+}
+
+.dashboard-quiz-history-empty {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 18px;
+  padding: 18px;
+  border: 1px dashed #dce6e9;
+  border-radius: 12px;
+  background: #fbfdfd;
+}
+
+.dashboard-quiz-history-empty-icon,
+.dashboard-quiz-history-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #e8f7f3;
+  color: #159b87;
+}
+
+.dashboard-quiz-history-empty strong {
+  display: block;
+  color: #263b50;
+  font-size: 13px;
+}
+
+.dashboard-quiz-history-empty p {
+  margin: 5px 0 0;
+  color: #89939b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.dashboard-quiz-history-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  color: #159b87;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.dashboard-quiz-history-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+}
+
+.dashboard-quiz-history-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 4px;
+  border-bottom: 1px solid #edf0f2;
+}
+
+.dashboard-quiz-history-item:last-child {
+  border-bottom: 0;
+}
+
+.dashboard-quiz-history-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.dashboard-quiz-history-info {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dashboard-quiz-history-info strong {
+  overflow: hidden;
+  color: #263b50;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-quiz-history-info span {
+  color: #89939b;
+  font-size: 11px;
+}
+
+.dashboard-quiz-history-score {
+  display: flex;
+  min-width: 52px;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.dashboard-quiz-history-score strong {
+  color: #159b87;
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.dashboard-quiz-history-score span {
+  color: #89939b;
+  font-size: 10px;
+}
+
+.dashboard-quiz-history-detail {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #f2f7f8;
+  color: #159b87;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.dashboard-quiz-history-detail:hover {
+  transform: translateX(2px);
+  background: #e3f5ef;
+}
+
+@media (max-width: 600px) {
+  .dashboard-quiz-history-empty {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .dashboard-quiz-history-action {
+    width: 100%;
+    margin-left: 59px;
+  }
+
+  .dashboard-quiz-history-item {
+    gap: 9px;
+  }
+
+  .dashboard-quiz-history-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .dashboard-quiz-history-info strong {
+    font-size: 12px;
+  }
+
+  .dashboard-quiz-history-info span {
+    font-size: 10px;
+  }
+}
+
+
+/* Saldo poin pengguna pada navbar Dashboard */
+.dashboard-points-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #f4e5c8;
+  border-radius: 999px;
+  background: #fff8e9;
+  color: #a76a20;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.dashboard-points-pill svg {
+  color: #e9a33e;
+}
+
+@media (max-width: 760px) {
+  .dashboard-points-pill {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+}

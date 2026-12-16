@@ -1,0 +1,44 @@
+
+:root {
+  /* Primary Colors */
+  --color-navy: #142F50;
+  --color-navy-light: #1D4168;
+  --color-teal: #20B59A;
+  --color-teal-light: #E0F5EF;
+  --color-orange: #FF963F;
+  --color-orange-light: #FFF0E2;
+
+  /* Background Colors */
+  --color-background: #F2F5FA;
+  --color-white: #FFFFFF;
+  --color-surface: #FFFFFF;
+
+  /* Text Colors */
+  --color-text-primary: #24364B;
+  --color-text-secondary: #758397;
+  --color-text-light: #A5AFBC;
+
+  /* Status Colors */
+  --color-success: #20B59A;
+  --color-danger: #E45D68;
+  --color-warning: #F4B942;
+
+  /* Border */
+  --color-border: #E5EAF0;
+
+  /* Typography */
+  --font-primary: 'Inter', sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(20, 47, 80, 0.05);
+  --shadow-md: 0 8px 24px rgba(20, 47, 80, 0.08);
+
+  /* Transitions */
+  --transition: all 0.25s ease;
+}

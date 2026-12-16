@@ -1,0 +1,236 @@
+/* Navbar bersama EtikaKu - dipakai untuk halaman publik dan aplikasi */
+
+.etika-shared-navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 0 6%;
+  background: #fff;
+  border-bottom: 1px solid #edf0f4;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-sizing: border-box;
+}
+
+.etika-shared-navbar .materials-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #263047;
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.etika-shared-navbar .materials-brand-mark {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #20a995;
+  color: #fff;
+}
+
+.etika-shared-navbar .materials-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+.etika-shared-navbar .materials-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 9px;
+  border-radius: 9px;
+  color: #747d91;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background .2s ease, color .2s ease;
+}
+
+.etika-shared-navbar .materials-nav-link:hover {
+  background: #f0f9f8;
+  color: #15988b;
+}
+
+.etika-shared-navbar .materials-nav-link.active {
+  background: #eaf8f6;
+  color: #15988b;
+}
+
+.etika-shared-navbar .materials-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.etika-shared-navbar .materials-points {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 11px;
+  border-radius: 20px;
+  background: #fff7e8;
+  color: #d9952f;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.etika-shared-navbar .materials-avatar {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e4f4f1;
+  color: #15988b;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.etika-shared-navbar .materials-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.etika-shared-navbar .materials-user-name {
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.etika-shared-navbar .materials-logout {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 9px;
+  background: #fff0ef;
+  color: #dc6460;
+  cursor: pointer;
+}
+
+.etika-shared-navbar .materials-logout:hover {
+  background: #ffe1df;
+}
+
+.etika-shared-navbar .materials-menu-toggle {
+  display: none;
+}
+
+/* Navbar publik: Beranda, Login, Register */
+.etika-shared-navbar:not(:has(.materials-user)) .materials-nav {
+  flex: 0 1 auto;
+  margin-left: auto;
+}
+
+@media (max-width: 1250px) {
+  .etika-shared-navbar {
+    padding: 0 3%;
+    gap: 10px;
+  }
+
+  .etika-shared-navbar .materials-nav {
+    gap: 0;
+  }
+
+  .etika-shared-navbar .materials-nav-link {
+    padding: 9px 6px;
+    font-size: 11px;
+  }
+
+  .etika-shared-navbar .materials-nav-link svg {
+    display: none;
+  }
+}
+
+@media (max-width: 950px) {
+  .etika-shared-navbar {
+    flex-wrap: wrap;
+    padding: 12px 5%;
+  }
+
+  .etika-shared-navbar .materials-menu-toggle {
+    display: block;
+    margin-left: auto;
+    padding: 8px 12px;
+    border: 1px solid #e5eaf0;
+    border-radius: 8px;
+    background: #fff;
+    color: #526176;
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+  }
+
+  .etika-shared-navbar .materials-nav {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 0;
+    border-top: 1px solid #edf0f4;
+  }
+
+  .etika-shared-navbar .materials-nav.show {
+    display: flex;
+  }
+
+  .etika-shared-navbar .materials-nav-link {
+    justify-content: flex-start;
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .etika-shared-navbar .materials-nav-link svg {
+    display: block;
+  }
+
+  .etika-shared-navbar .materials-user {
+    order: 3;
+  }
+
+  .etika-shared-navbar:not(:has(.materials-user)) .materials-nav {
+    order: 4;
+  }
+}
+
+@media (max-width: 520px) {
+  .etika-shared-navbar .materials-user-name {
+    display: none;
+  }
+
+  .etika-shared-navbar .materials-user {
+    gap: 6px;
+  }
+
+  .etika-shared-navbar .materials-points {
+    padding: 7px 8px;
+    font-size: 10px;
+  }
+}

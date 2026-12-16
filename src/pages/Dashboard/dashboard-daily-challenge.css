@@ -1,0 +1,70 @@
+/* Ringkasan Tantangan Harian pada Dashboard EtikaKu */
+.dashboard-daily-challenge-panel {
+  margin-top: 22px;
+}
+.dashboard-daily-challenge-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  border: 1px solid #e6edf0;
+  border-radius: 13px;
+  background: #f8fbfc;
+}
+.dashboard-daily-challenge-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #e5f6f1;
+  color: #15977f;
+}
+.dashboard-daily-challenge-copy {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+}
+.dashboard-daily-challenge-copy strong {
+  color: #20364f;
+  font-size: 14px;
+}
+.dashboard-daily-challenge-copy span {
+  color: #7b8996;
+  font-size: 12px;
+}
+.dashboard-daily-challenge-button {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 14px;
+  border-radius: 9px;
+  background: #ff9142;
+  color: #173653;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background .2s ease, transform .2s ease;
+}
+.dashboard-daily-challenge-button:hover {
+  background: #f47f2b;
+  transform: translateY(-1px);
+}
+@media (max-width: 600px) {
+  .dashboard-daily-challenge-content {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .dashboard-daily-challenge-copy {
+    flex-basis: calc(100% - 65px);
+  }
+  .dashboard-daily-challenge-button {
+    margin-left: 63px;
+  }
+}

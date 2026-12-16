@@ -1,0 +1,295 @@
+/*
+ * EtikaKu — shared navigation overrides
+ * Gunakan bersama App.jsx:
+ * import "./pages/etika-navigation-overrides.css";
+ *
+ * Navbar Tantangan Harian dan Pencapaian mengikuti Simulasi.
+ */
+
+/* Status fitur yang belum tersedia */
+.materials-nav-link.nav-unavailable {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  opacity: .55;
+  cursor: not-allowed;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.materials-nav-link.nav-unavailable small {
+  display: inline-block;
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: rgba(32, 169, 149, .12);
+  color: #168b7b;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Samakan navbar Daily Challenges dan Achievements dengan Simulations */
+.daily-page.daily-page .materials-navbar,
+.achievements-page.achievements-page .materials-navbar {
+  width: 100%;
+  min-height: 76px;
+  height: auto;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 0 6%;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #fff;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.daily-page.daily-page .materials-brand,
+.achievements-page.achievements-page .materials-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  color: #263047;
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.daily-page.daily-page .materials-brand-mark,
+.achievements-page.achievements-page .materials-brand-mark {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #20a995;
+  color: #fff;
+}
+
+.daily-page.daily-page .materials-nav,
+.achievements-page.achievements-page .materials-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.daily-page.daily-page .materials-nav-link,
+.achievements-page.achievements-page .materials-nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 11px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #747d91;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: background .2s ease, color .2s ease;
+}
+
+.daily-page.daily-page .materials-nav-link:hover,
+.achievements-page.achievements-page .materials-nav-link:hover {
+  background: #f0f9f8;
+  color: #15988b;
+}
+
+.daily-page.daily-page .materials-nav-link.active,
+.achievements-page.achievements-page .materials-nav-link.active {
+  background: #eaf8f6;
+  color: #15988b;
+  font-weight: 700;
+}
+
+.daily-page.daily-page .materials-user,
+.achievements-page.achievements-page .materials-user {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.daily-page.daily-page .materials-points,
+.achievements-page.achievements-page .materials-points {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 11px;
+  border-radius: 20px;
+  background: #fff7e8;
+  color: #d9952f;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.daily-page.daily-page .materials-avatar,
+.achievements-page.achievements-page .materials-avatar {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e4f4f1;
+  color: #15988b;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.daily-page.daily-page .materials-avatar-image,
+.achievements-page.achievements-page .materials-avatar-image {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.daily-page.daily-page .materials-user-name,
+.achievements-page.achievements-page .materials-user-name {
+  max-width: 100px;
+  overflow: hidden;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.daily-page.daily-page .materials-logout,
+.achievements-page.achievements-page .materials-logout {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 9px;
+  background: #fff0ef;
+  color: #dc6460;
+  cursor: pointer;
+}
+
+.daily-page.daily-page .materials-logout:hover,
+.achievements-page.achievements-page .materials-logout:hover {
+  background: #ffe1df;
+}
+
+.daily-page.daily-page .materials-menu-toggle,
+.achievements-page.achievements-page .materials-menu-toggle {
+  display: none;
+}
+
+/* Pastikan judul banner Tantangan Harian terbaca di latar navy */
+.daily-page.daily-page .daily-progress-banner h2 {
+  color: #fff;
+}
+
+/* Breakpoint yang sama dengan navbar Simulasi */
+@media (max-width: 1100px) {
+  .daily-page.daily-page .materials-nav,
+  .achievements-page.achievements-page .materials-nav {
+    gap: 2px;
+  }
+
+  .daily-page.daily-page .materials-nav-link,
+  .achievements-page.achievements-page .materials-nav-link {
+    padding: 9px 7px;
+    font-size: 11px;
+  }
+
+  .daily-page.daily-page .materials-user,
+  .achievements-page.achievements-page .materials-user {
+    gap: 7px;
+  }
+
+  .daily-page.daily-page .materials-user-name,
+  .achievements-page.achievements-page .materials-user-name {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .daily-page.daily-page .materials-navbar,
+  .achievements-page.achievements-page .materials-navbar {
+    flex-wrap: wrap;
+    padding: 12px 5%;
+  }
+
+  .daily-page.daily-page .materials-menu-toggle,
+  .achievements-page.achievements-page .materials-menu-toggle {
+    display: block;
+    padding: 8px 11px;
+    border: 1px solid #e8edf1;
+    border-radius: 8px;
+    background: #fff;
+    color: #263047;
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+  }
+
+  .daily-page.daily-page .materials-nav,
+  .achievements-page.achievements-page .materials-nav {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 0;
+    border-top: 1px solid #edf0f4;
+  }
+
+  .daily-page.daily-page .materials-nav.show,
+  .achievements-page.achievements-page .materials-nav.show {
+    display: flex;
+  }
+
+  .daily-page.daily-page .materials-nav-link,
+  .achievements-page.achievements-page .materials-nav-link {
+    justify-content: flex-start;
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .daily-page.daily-page .materials-nav-link svg,
+  .achievements-page.achievements-page .materials-nav-link svg {
+    display: block;
+  }
+
+  .daily-page.daily-page .materials-user,
+  .achievements-page.achievements-page .materials-user {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .daily-page.daily-page .materials-user-name,
+  .achievements-page.achievements-page .materials-user-name {
+    display: none;
+  }
+
+  .daily-page.daily-page .materials-points,
+  .achievements-page.achievements-page .materials-points {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+}
